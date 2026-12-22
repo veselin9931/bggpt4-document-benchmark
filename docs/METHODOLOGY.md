@@ -53,6 +53,8 @@ photo. See `scripts/make_synthetic_pages.py`.
   counts as errors.
 - **Repetition.** An answer is stopped and counted as a loop after more than 300 blank characters or more than 1,000
   copies of one character in a row. Text written before the loop is scored; the rest of the page counts as missed.
+  Ten stopped pages were later run again with limits of 3,000 blanks and 10,000 copies. None recovered and every score
+  stayed the same.
 
 ## Statistics
 

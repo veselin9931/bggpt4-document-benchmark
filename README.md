@@ -43,9 +43,9 @@ A typical case is a form line such as `APPROVED: ..........`. The model starts t
 text. Because this wastes minutes per page, the runner stops an answer after more than 300 blanks or 1,000 copies of one
 character in a row.
 
-**Did the stop cut off answers that would have recovered?** Not in any case checked so far. Two of the twelve looped
-pages ran to the 8,192-token limit before the stop existed. Three more were run again with limits ten times higher, and
-none returned to the text. The check of the other seven is still in progress.
+**Did the stop cut off answers that would have recovered?** No sign of it. Two of the twelve looped pages had run to the
+8,192-token limit before the stop existed. The other ten were run again with limits ten times higher: eight looped past
+the higher limit, two ran to the token limit, and none returned to the text. No score changed.
 
 **What is not known: the cause.** It may lie in the model, in the 4-bit weights or in the runtime. BgGPT G4 looped on
 seven pages that Gemma 4 finished, Gemma 4 on one that BgGPT G4 finished (exact McNemar p = 0.07), so a difference
@@ -104,9 +104,9 @@ Details: [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
 ## Limitations
 
 - **Reference values were not produced independently.** An AI model that is not among the four tested
-  transcribed the expected fields. 160 of the
-  193 printed values match the text layer of the source PDFs, which can contain errors of its own; the other 33 were
-  checked only by the same AI model. One person reviewed all handwritten values, but saw the proposed value while doing so.
+  transcribed the expected fields. 160 of the 193 printed values match the text layer of the source PDFs, which can
+  contain errors of its own; the other 33 were checked only by the same AI model. One person reviewed all handwritten
+  values, but saw the proposed value while doing so.
 - **Small, convenient sample.** 21 real pages, mostly from two municipalities, with several pages of the same document
   type. Few invoices.
 - **One run per page, one quantization.** Full-precision weights and other runtimes were not tested. The repetition may
