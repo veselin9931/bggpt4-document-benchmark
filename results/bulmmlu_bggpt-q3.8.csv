@@ -1,0 +1,491 @@
+id,gold,answer,correct,finish,tokens,seconds
+April Uprising:L1,A,A,1,stop,36,1.6
+April Uprising:L2,A,A,1,stop,101,3.6
+April Uprising:L3,C,D,0,stop,82,4.2
+April Uprising:L4,C,C,1,stop,104,4.1
+April Uprising:L5,B,B,1,stop,105,4.5
+April Uprising:L6,D,D,1,stop,69,2.6
+April Uprising:L7,A,B,0,stop,77,3.2
+April Uprising:L8,A,A,1,stop,75,2.6
+April Uprising:L9,B,C,0,stop,58,2.5
+April Uprising:L10,C,C,1,stop,33,1.8
+April Uprising:L11,A,C,0,stop,36,1.6
+April Uprising:L12,A,A,1,stop,76,2.9
+April Uprising:L13,A,A,1,stop,163,5.6
+April Uprising:L14,A,A,1,stop,57,1.9
+April Uprising:L15,D,D,1,stop,141,5.7
+April Uprising:L18,A,B,0,stop,98,3.1
+April Uprising:L19,D,B,0,stop,76,2.9
+April Uprising:L20,C,C,1,stop,50,2.1
+April Uprising:L21,B,B,1,stop,75,3.2
+April Uprising:L22,D,C,0,stop,62,2.5
+April Uprising:L23,A,A,1,stop,133,4.8
+April Uprising:L24,D,D,1,stop,68,3.0
+April Uprising:L25,C,B,0,stop,86,3.1
+April Uprising:L26,D,C,0,stop,110,4.0
+April Uprising:L27,A,A,1,stop,73,2.7
+April Uprising:L28,C,D,0,stop,71,2.6
+April Uprising:L29,A,A,1,stop,84,3.3
+April Uprising:L30,B,C,0,stop,65,2.6
+April Uprising:L31,C,C,1,stop,61,2.3
+April Uprising:L32,A,A,1,stop,64,2.7
+April Uprising:L33,D,B,0,stop,73,2.5
+April Uprising:L34,C,C,1,stop,125,4.4
+April Uprising:L35,B,D,0,stop,75,2.7
+April Uprising:L36,C,B,0,stop,63,2.2
+April Uprising:L37,D,D,1,stop,131,5.0
+April Uprising:L38,D,D,1,stop,77,3.3
+April Uprising:L39,B,B,1,stop,288,9.6
+April Uprising:L40,D,D,1,stop,167,6.7
+April Uprising:L41,A,A,1,stop,84,2.7
+April Uprising:L42,C,C,1,stop,188,7.2
+April Uprising:L43,A,A,1,stop,115,3.9
+April Uprising:L44,D,C,0,stop,206,6.6
+April Uprising:L45,B,B,1,stop,190,6.9
+April Uprising:L46,B,C,0,stop,60,2.4
+April Uprising:L47,A,A,1,stop,59,2.6
+April Uprising:L48,D,D,1,stop,124,4.5
+April Uprising:L49,B,D,0,stop,90,3.3
+April Uprising:L50,B,B,1,stop,77,3.0
+April Uprising:L51,C,D,0,stop,112,4.8
+April Uprising:L52,A,D,0,stop,148,5.3
+April Uprising:L53,C,C,1,stop,144,5.7
+April Uprising:L54,C,B,0,stop,49,2.8
+April Uprising:L55,C,C,1,stop,74,3.0
+April Uprising:L56,D,D,1,stop,118,5.2
+April Uprising:L60,C,A,0,stop,66,3.0
+April Uprising:L64,C,C,1,stop,90,3.8
+April Uprising:L65,B,C,0,stop,76,3.1
+April Uprising:L66,A,C,0,stop,63,2.9
+April Uprising:L67,D,D,1,stop,96,3.5
+April Uprising:L68,A,A,1,stop,62,3.1
+April Uprising:L69,A,A,1,stop,69,2.9
+April Uprising:L70,A,D,0,stop,45,2.4
+April Uprising:L71,D,D,1,stop,70,2.5
+April Uprising:L72,B,B,1,stop,111,3.8
+April Uprising:L73,B,A,0,stop,79,2.8
+April Uprising:L74,C,D,0,stop,77,2.7
+April Uprising:L75,B,B,1,stop,58,2.2
+April Uprising:L76,D,B,0,stop,62,1.9
+April Uprising:L77,C,C,1,stop,264,7.7
+April Uprising:L78,D,A,0,stop,69,2.5
+April Uprising:L79,B,C,0,stop,49,1.9
+April Uprising:L80,A,A,1,stop,156,5.0
+April Uprising:L81,D,D,1,stop,135,5.4
+April Uprising:L82,B,B,1,stop,26,1.1
+April Uprising:L83,A,A,1,stop,51,2.0
+April Uprising:L84,D,D,1,stop,115,4.0
+April Uprising:L85,B,B,1,stop,72,2.9
+April Uprising:L86,A,A,1,stop,67,2.7
+April Uprising:L87,B,B,1,stop,73,3.2
+April Uprising:L88,C,B,0,stop,89,3.2
+April Uprising:L89,C,A,0,stop,110,4.0
+April Uprising:L90,D,D,1,stop,78,2.9
+April Uprising:L91,C,B,0,stop,101,3.9
+April Uprising:L92,D,C,0,stop,95,3.3
+April Uprising:L93,A,D,0,stop,72,3.3
+April Uprising:L94,B,B,1,stop,50,2.1
+April Uprising:L95,D,B,0,stop,58,2.2
+April Uprising:L96,D,D,1,stop,79,3.4
+April Uprising:L97,D,C,0,stop,66,2.7
+April Uprising:L98,D,D,1,stop,61,3.0
+April Uprising:L99,C,A,0,stop,120,5.3
+April Uprising:L100,B,A,0,stop,74,3.1
+April Uprising:L101,A,B,0,stop,71,2.8
+April Uprising:L102,D,D,1,stop,73,2.6
+April Uprising:L103,D,D,1,stop,54,1.9
+April Uprising:L104,A,A,1,stop,103,3.7
+April Uprising:L105,C,B,0,stop,63,2.4
+April Uprising:L106,D,B,0,stop,131,5.2
+April Uprising:L107,D,D,1,stop,76,3.2
+April Uprising:L108,A,A,1,stop,85,4.0
+April Uprising:L109,B,B,1,stop,85,3.9
+April Uprising:L111,D,D,1,stop,107,4.8
+April Uprising:L112,D,D,1,stop,163,6.1
+April Uprising:L113,B,B,1,stop,66,3.0
+April Uprising:L114,D,B,0,stop,85,3.4
+April Uprising:L116,B,B,1,stop,168,6.5
+April Uprising:L117,A,A,1,stop,45,1.6
+April Uprising:L118,C,A,0,stop,83,3.4
+April Uprising:L119,B,B,1,stop,82,2.9
+April Uprising:L120,B,B,1,stop,77,3.0
+April Uprising:L121,D,D,1,stop,42,1.9
+April Uprising:L122,A,A,1,stop,64,2.1
+April Uprising:L123,D,D,1,stop,99,3.5
+April Uprising:L124,D,D,1,stop,89,3.0
+April Uprising:L125,A,A,1,stop,111,4.0
+April Uprising:L126,C,C,1,stop,60,2.7
+April Uprising:L127,C,D,0,stop,138,5.3
+April Uprising:L128,A,A,1,stop,115,4.2
+April Uprising:L129,B,A,0,stop,92,3.7
+April Uprising:L130,C,D,0,stop,144,5.4
+Contemporary Bulgarian poets:L1,A,D,0,stop,88,3.8
+Contemporary Bulgarian poets:L2,B,B,1,stop,124,5.4
+Contemporary Bulgarian poets:L3,C,C,1,stop,65,2.2
+Contemporary Bulgarian poets:L4,D,C,0,stop,61,2.5
+Contemporary Bulgarian poets:L5,C,C,1,stop,137,5.0
+Contemporary Bulgarian poets:L6,D,D,1,stop,41,1.9
+Contemporary Bulgarian poets:L7,A,B,0,stop,36,1.7
+Contemporary Bulgarian poets:L8,B,C,0,stop,62,2.1
+Contemporary Bulgarian poets:L9,D,C,0,stop,58,2.5
+Contemporary Bulgarian poets:L10,A,D,0,stop,46,1.8
+Contemporary Bulgarian poets:L11,D,C,0,stop,40,1.6
+Contemporary Bulgarian poets:L12,A,B,0,stop,101,3.3
+Contemporary Bulgarian poets:L13,D,A,0,stop,35,1.7
+Contemporary Bulgarian poets:L14,B,B,1,stop,22,1.0
+Contemporary Bulgarian poets:L15,C,D,0,stop,46,2.0
+Contemporary Bulgarian poets:L16,B,D,0,stop,60,2.2
+Contemporary Bulgarian poets:L17,C,A,0,stop,45,1.7
+Contemporary Bulgarian poets:L18,D,D,1,stop,47,2.5
+Contemporary Bulgarian poets:L19,C,A,0,stop,127,5.0
+Contemporary Bulgarian poets:L20,C,B,0,stop,63,2.7
+Contemporary Bulgarian poets:L21,D,B,0,stop,93,4.4
+Contemporary Bulgarian poets:L22,B,B,1,stop,67,3.2
+Contemporary Bulgarian poets:L23,B,A,0,stop,66,2.5
+Contemporary Bulgarian poets:L24,C,A,0,stop,52,2.1
+Contemporary Bulgarian poets:L25,C,C,1,stop,43,1.8
+Contemporary Bulgarian poets:L26,A,B,0,stop,57,2.2
+Contemporary Bulgarian poets:L27,A,A,1,stop,116,4.9
+Contemporary Bulgarian poets:L28,A,D,0,stop,50,2.2
+Contemporary Bulgarian poets:L29,C,C,1,stop,69,2.3
+Contemporary Bulgarian poets:L30,C,B,0,stop,73,3.5
+Contemporary Bulgarian poets:L31,D,B,0,stop,65,2.5
+Contemporary Bulgarian poets:L32,A,A,1,stop,111,4.4
+Contemporary Bulgarian poets:L34,B,C,0,stop,61,2.2
+Contemporary Bulgarian poets:L35,D,A,0,stop,37,1.9
+Contemporary Bulgarian poets:L36,A,C,0,stop,86,3.3
+Contemporary Bulgarian poets:L37,D,A,0,stop,58,2.2
+Contemporary Bulgarian poets:L38,A,D,0,stop,86,3.1
+Contemporary Bulgarian poets:L39,D,D,1,stop,35,1.8
+Contemporary Bulgarian poets:L40,B,B,1,stop,53,2.3
+Contemporary Bulgarian poets:L41,C,B,0,stop,78,2.9
+Contemporary Bulgarian poets:L42,B,A,0,stop,71,2.4
+Contemporary Bulgarian poets:L43,C,B,0,stop,99,4.1
+Contemporary Bulgarian poets:L44,D,C,0,stop,41,1.7
+Contemporary Bulgarian poets:L45,C,B,0,stop,67,2.4
+Contemporary Bulgarian poets:L46,C,C,1,stop,47,1.9
+Contemporary Bulgarian poets:L47,D,B,0,stop,37,1.5
+Contemporary Bulgarian poets:L48,B,D,0,stop,87,3.3
+Contemporary Bulgarian poets:L49,B,B,1,stop,59,2.7
+Contemporary Bulgarian poets:L50,C,C,1,stop,63,2.3
+Contemporary Bulgarian poets:L51,C,D,0,stop,76,2.9
+Contemporary Bulgarian poets:L52,A,D,0,stop,41,2.0
+Contemporary Bulgarian poets:L53,A,A,1,stop,123,4.7
+Contemporary Bulgarian poets:L54,A,A,1,stop,112,4.4
+Contemporary Bulgarian poets:L55,C,B,0,stop,48,2.1
+Contemporary Bulgarian poets:L56,C,C,1,stop,90,3.1
+Contemporary Bulgarian poets:L57,B,B,1,stop,36,1.3
+Contemporary Bulgarian poets:L58,C,D,0,stop,61,2.3
+Contemporary Bulgarian poets:L59,D,B,0,stop,54,3.1
+Contemporary Bulgarian poets:L60,C,D,0,stop,61,2.4
+Contemporary Bulgarian poets:L61,B,A,0,stop,51,2.1
+Contemporary Bulgarian poets:L62,D,D,1,stop,36,1.8
+Contemporary Bulgarian poets:L63,A,A,1,stop,108,4.6
+Contemporary Bulgarian poets:L64,D,B,0,stop,34,1.5
+Contemporary Bulgarian poets:L65,C,D,0,stop,81,2.9
+Contemporary Bulgarian poets:L66,C,B,0,stop,75,2.6
+Contemporary Bulgarian poets:L67,A,D,0,stop,38,1.4
+Contemporary Bulgarian poets:L68,A,C,0,stop,39,1.4
+Contemporary Bulgarian poets:L69,A,C,0,stop,49,1.9
+Contemporary Bulgarian poets:L70,B,B,1,stop,47,2.0
+Contemporary Bulgarian poets:L71,B,B,1,stop,73,2.9
+Contemporary Bulgarian poets:L72,D,A,0,stop,91,4.2
+Contemporary Bulgarian poets:L73,A,A,1,stop,69,2.3
+Contemporary Bulgarian poets:L74,C,C,1,stop,82,3.2
+Contemporary Bulgarian poets:L78,D,D,1,stop,21,1.2
+Contemporary Bulgarian poets:L79,A,C,0,stop,61,2.5
+Contemporary Bulgarian poets:L80,C,B,0,stop,28,1.3
+Contemporary Bulgarian poets:L81,D,D,1,stop,53,1.8
+Contemporary Bulgarian poets:L82,D,D,1,stop,112,4.1
+Contemporary Bulgarian poets:L83,A,A,1,stop,90,3.7
+Contemporary Bulgarian poets:L84,A,D,0,stop,82,2.9
+Contemporary Bulgarian poets:L85,C,C,1,stop,49,2.2
+Contemporary Bulgarian poets:L86,C,B,0,stop,44,2.0
+Contemporary Bulgarian poets:L87,B,B,1,stop,97,3.8
+Contemporary Bulgarian poets:L88,A,A,1,stop,93,4.3
+Contemporary Bulgarian poets:L89,C,A,0,stop,555,19.3
+Contemporary Bulgarian poets:L93,A,B,0,stop,106,4.4
+Contemporary Bulgarian poets:L97,D,A,0,stop,49,2.0
+Contemporary Bulgarian poets:L98,D,A,0,stop,21,1.2
+Contemporary Bulgarian poets:L99,C,C,1,stop,50,2.1
+Contemporary Bulgarian poets:L100,A,A,1,stop,69,2.4
+Contemporary Bulgarian poets:L102,A,D,0,stop,75,2.6
+Contemporary Bulgarian poets:L103,C,B,0,stop,95,3.4
+Contemporary Bulgarian poets:L104,B,B,1,stop,75,2.6
+Contemporary Bulgarian poets:L105,A,D,0,stop,39,1.3
+Contemporary Bulgarian poets:L106,A,A,1,stop,37,1.3
+Contemporary Bulgarian poets:L107,A,A,1,stop,75,2.9
+Contemporary Bulgarian poets:L108,B,B,1,stop,100,3.5
+Contemporary Bulgarian poets:L109,C,B,0,stop,109,3.9
+Contemporary Bulgarian poets:L110,C,D,0,stop,75,2.8
+Contemporary Bulgarian poets:L111,A,C,0,stop,80,3.6
+Contemporary Bulgarian poets:L112,C,D,0,stop,97,3.5
+Contemporary Bulgarian poets:L113,B,A,0,stop,77,2.7
+Contemporary Bulgarian poets:L114,B,A,0,stop,45,2.1
+Contemporary Bulgarian poets:L115,D,D,1,stop,40,1.8
+Contemporary Bulgarian poets:L116,A,C,0,stop,45,1.8
+Contemporary Bulgarian poets:L117,C,B,0,stop,40,1.8
+Contemporary Bulgarian poets:L118,A,A,1,stop,64,2.6
+Contemporary Bulgarian poets:L119,A,B,0,stop,65,2.7
+Contemporary Bulgarian poets:L120,C,B,0,stop,44,2.1
+Contemporary Bulgarian poets:L121,B,D,0,stop,20,1.2
+Contemporary Bulgarian poets:L122,A,D,0,stop,115,4.7
+Contemporary Bulgarian poets:L123,D,C,0,stop,79,3.2
+Contemporary Bulgarian poets:L124,C,C,1,stop,39,1.6
+Contemporary Bulgarian poets:L125,B,B,1,stop,43,1.9
+Contemporary Bulgarian poets:L126,A,C,0,stop,121,4.8
+Contemporary Bulgarian poets:L127,A,C,0,stop,79,2.5
+Contemporary Bulgarian poets:L128,C,B,0,stop,84,3.0
+Contemporary Bulgarian poets:L129,B,D,0,stop,77,2.8
+Contemporary Bulgarian poets:L130,C,D,0,stop,84,2.6
+Modern economy of Bulgaria:L1,C,C,1,stop,122,4.0
+Modern economy of Bulgaria:L2,A,C,0,stop,115,3.4
+Modern economy of Bulgaria:L3,D,D,1,stop,178,6.4
+Modern economy of Bulgaria:L4,B,A,0,stop,109,3.7
+Modern economy of Bulgaria:L5,A,A,1,stop,148,5.6
+Modern economy of Bulgaria:L6,D,B,0,stop,165,6.0
+Modern economy of Bulgaria:L7,A,C,0,stop,108,4.1
+Modern economy of Bulgaria:L8,A,D,0,stop,118,4.1
+Modern economy of Bulgaria:L9,D,D,1,stop,97,3.8
+Modern economy of Bulgaria:L10,A,A,1,stop,110,3.9
+Modern economy of Bulgaria:L11,D,D,1,stop,139,5.0
+Modern economy of Bulgaria:L12,C,A,0,stop,125,4.6
+Modern economy of Bulgaria:L13,B,B,1,stop,147,5.6
+Modern economy of Bulgaria:L14,C,C,1,stop,86,3.0
+Modern economy of Bulgaria:L15,C,C,1,stop,112,3.7
+Modern economy of Bulgaria:L16,A,A,1,stop,113,4.2
+Modern economy of Bulgaria:L17,C,D,0,stop,137,5.0
+Modern economy of Bulgaria:L18,D,B,0,stop,108,3.7
+Modern economy of Bulgaria:L19,A,A,1,stop,104,3.6
+Modern economy of Bulgaria:L20,B,B,1,stop,180,6.5
+Modern economy of Bulgaria:L22,C,A,0,stop,100,3.8
+Modern economy of Bulgaria:L23,D,A,0,stop,96,3.4
+Modern economy of Bulgaria:L24,A,B,0,stop,107,3.7
+Modern economy of Bulgaria:L25,C,B,0,stop,118,4.3
+Modern economy of Bulgaria:L26,A,A,1,stop,116,4.0
+Modern economy of Bulgaria:L27,D,C,0,stop,113,4.2
+Modern economy of Bulgaria:L28,B,A,0,stop,66,2.5
+Modern economy of Bulgaria:L29,A,C,0,stop,73,2.7
+Modern economy of Bulgaria:L30,B,D,0,stop,89,3.1
+Modern economy of Bulgaria:L31,A,D,0,stop,84,3.0
+Modern economy of Bulgaria:L32,C,C,1,stop,91,3.0
+Modern economy of Bulgaria:L33,C,C,1,stop,85,3.0
+Modern economy of Bulgaria:L34,B,B,1,stop,86,3.0
+Modern economy of Bulgaria:L35,C,C,1,stop,67,2.7
+Modern economy of Bulgaria:L36,B,D,0,stop,96,3.4
+Modern economy of Bulgaria:L37,B,B,1,stop,189,6.3
+Modern economy of Bulgaria:L38,A,A,1,stop,203,6.9
+Modern economy of Bulgaria:L39,A,A,1,stop,70,2.8
+Modern economy of Bulgaria:L40,A,B,0,stop,130,5.0
+Modern economy of Bulgaria:L41,A,A,1,stop,105,4.1
+Modern economy of Bulgaria:L42,C,C,1,stop,75,3.0
+Modern economy of Bulgaria:L43,D,D,1,stop,75,3.1
+Modern economy of Bulgaria:L44,D,C,0,stop,121,4.5
+Modern economy of Bulgaria:L45,C,C,1,stop,108,3.9
+Modern economy of Bulgaria:L46,D,D,1,stop,59,2.2
+Modern economy of Bulgaria:L47,B,A,0,stop,72,2.7
+Modern economy of Bulgaria:L49,C,A,0,stop,123,4.7
+Modern economy of Bulgaria:L50,C,C,1,stop,99,3.6
+Modern economy of Bulgaria:L51,B,C,0,stop,111,3.9
+Modern economy of Bulgaria:L52,C,B,0,stop,74,2.8
+Modern economy of Bulgaria:L53,A,A,1,stop,128,4.9
+Modern economy of Bulgaria:L54,D,B,0,stop,84,3.0
+Modern economy of Bulgaria:L55,D,A,0,stop,62,2.4
+Modern economy of Bulgaria:L56,B,B,1,stop,83,3.1
+Modern economy of Bulgaria:L57,C,A,0,stop,68,2.7
+Modern economy of Bulgaria:L58,A,D,0,stop,51,2.1
+Modern economy of Bulgaria:L59,C,B,0,stop,125,4.8
+Modern economy of Bulgaria:L60,B,B,1,stop,110,4.4
+Modern economy of Bulgaria:L61,D,A,0,stop,125,4.1
+Modern economy of Bulgaria:L62,C,A,0,stop,151,5.7
+Modern economy of Bulgaria:L63,A,A,1,stop,91,3.1
+Modern economy of Bulgaria:L64,A,C,0,stop,87,2.8
+Modern economy of Bulgaria:L65,A,A,1,stop,128,4.1
+Modern economy of Bulgaria:L66,B,B,1,stop,78,3.1
+Modern economy of Bulgaria:L67,D,C,0,stop,97,3.6
+Modern economy of Bulgaria:L68,C,A,0,stop,131,4.7
+Modern economy of Bulgaria:L69,C,C,1,stop,101,3.6
+Modern economy of Bulgaria:L70,B,B,1,stop,135,4.1
+Modern economy of Bulgaria:L71,D,D,1,stop,129,4.3
+Modern economy of Bulgaria:L72,D,B,0,stop,176,6.2
+Modern economy of Bulgaria:L73,C,C,1,stop,146,5.4
+Modern economy of Bulgaria:L74,B,B,1,stop,155,6.0
+Modern economy of Bulgaria:L75,A,B,0,stop,128,5.3
+Modern economy of Bulgaria:L76,B,B,1,stop,88,3.3
+Modern economy of Bulgaria:L77,B,B,1,stop,183,6.5
+Modern economy of Bulgaria:L78,C,A,0,stop,105,4.3
+Modern economy of Bulgaria:L79,A,A,1,stop,96,4.2
+Modern economy of Bulgaria:L80,B,A,0,stop,63,2.5
+Modern economy of Bulgaria:L81,C,C,1,stop,143,5.0
+Modern economy of Bulgaria:L82,A,C,0,stop,152,4.8
+Modern economy of Bulgaria:L83,D,D,1,stop,36,1.7
+Modern economy of Bulgaria:L84,B,C,0,stop,123,4.6
+Modern economy of Bulgaria:L85,D,B,0,stop,159,5.4
+Modern economy of Bulgaria:L86,A,A,1,stop,97,3.2
+Modern economy of Bulgaria:L87,D,A,0,stop,68,2.7
+Modern economy of Bulgaria:L88,C,B,0,stop,89,3.0
+Modern economy of Bulgaria:L89,C,A,0,stop,107,3.7
+Modern economy of Bulgaria:L90,A,C,0,stop,174,6.0
+Modern economy of Bulgaria:L91,C,A,0,stop,88,3.4
+Modern economy of Bulgaria:L92,A,A,1,stop,139,4.8
+Modern economy of Bulgaria:L93,D,A,0,stop,90,3.5
+Modern economy of Bulgaria:L94,B,A,0,stop,92,3.4
+Modern economy of Bulgaria:L95,C,D,0,stop,74,2.8
+Modern economy of Bulgaria:L96,B,B,1,stop,135,4.4
+Modern economy of Bulgaria:L97,C,C,1,stop,92,3.4
+Modern economy of Bulgaria:L98,B,B,1,stop,66,2.5
+Modern economy of Bulgaria:L99,C,A,0,stop,102,3.8
+Modern economy of Bulgaria:L100,C,C,1,stop,89,3.1
+Modern economy of Bulgaria:L101,D,D,1,stop,74,2.9
+Modern economy of Bulgaria:L102,A,B,0,stop,65,2.3
+Modern economy of Bulgaria:L103,D,C,0,stop,64,2.4
+Modern economy of Bulgaria:L104,A,C,0,stop,77,3.0
+Modern economy of Bulgaria:L105,D,C,0,stop,84,2.8
+Modern economy of Bulgaria:L106,B,A,0,stop,97,3.6
+Modern economy of Bulgaria:L107,A,A,1,stop,144,5.5
+Modern economy of Bulgaria:L108,B,C,0,stop,88,3.2
+Modern economy of Bulgaria:L109,A,D,0,stop,148,5.5
+Modern economy of Bulgaria:L110,D,B,0,stop,131,4.4
+Modern economy of Bulgaria:L111,B,B,1,stop,87,2.9
+Modern economy of Bulgaria:L112,C,C,1,stop,91,3.5
+Modern economy of Bulgaria:L113,A,B,0,stop,113,3.4
+Modern economy of Bulgaria:L114,C,C,1,stop,121,4.2
+Modern economy of Bulgaria:L115,B,B,1,stop,67,2.1
+Modern economy of Bulgaria:L116,C,A,0,stop,247,8.7
+Modern economy of Bulgaria:L117,C,C,1,stop,44,1.7
+Modern economy of Bulgaria:L118,B,B,1,stop,128,4.5
+Modern economy of Bulgaria:L119,A,B,0,stop,136,5.3
+Modern economy of Bulgaria:L120,D,B,0,stop,69,2.4
+Modern economy of Bulgaria:L121,A,A,1,stop,65,2.4
+Modern economy of Bulgaria:L122,C,B,0,stop,75,3.1
+Modern economy of Bulgaria:L123,D,A,0,stop,62,2.4
+Modern economy of Bulgaria:L124,A,A,1,stop,83,3.2
+Modern economy of Bulgaria:L125,C,A,0,stop,84,3.5
+Modern economy of Bulgaria:L126,A,A,1,stop,226,8.0
+Modern economy of Bulgaria:L127,A,A,1,stop,133,5.5
+Modern economy of Bulgaria:L128,A,A,1,stop,83,3.2
+Modern economy of Bulgaria:L129,B,A,0,stop,103,3.3
+Modern economy of Bulgaria:L130,D,A,0,stop,65,2.7
+Modern economy of Bulgaria:L131,A,B,0,stop,102,3.4
+Modern economy of Bulgaria:L132,B,D,0,stop,88,3.0
+Modern economy of Bulgaria:L133,D,B,0,stop,92,3.3
+Modern economy of Bulgaria:L134,A,D,0,stop,78,2.6
+Modern economy of Bulgaria:L135,B,A,0,stop,128,4.4
+Spelling and Grammar:L1,A,A,1,stop,119,4.4
+Spelling and Grammar:L2,C,C,1,stop,121,5.0
+Spelling and Grammar:L3,C,C,1,stop,52,2.4
+Spelling and Grammar:L4,C,B,0,stop,84,3.3
+Spelling and Grammar:L5,A,D,0,stop,163,5.5
+Spelling and Grammar:L6,B,B,1,stop,123,5.1
+Spelling and Grammar:L7,B,B,1,stop,58,2.4
+Spelling and Grammar:L8,D,D,1,stop,149,5.3
+Spelling and Grammar:L9,B,B,1,stop,136,5.1
+Spelling and Grammar:L10,A,A,1,stop,88,3.5
+Spelling and Grammar:L11,D,D,1,stop,115,4.9
+Spelling and Grammar:L12,A,A,1,stop,160,6.1
+Spelling and Grammar:L13,D,D,1,stop,129,4.9
+Spelling and Grammar:L14,C,C,1,stop,118,4.4
+Spelling and Grammar:L15,C,C,1,stop,123,5.1
+Spelling and Grammar:L16,C,C,1,stop,123,4.3
+Spelling and Grammar:L17,D,D,1,stop,102,3.9
+Spelling and Grammar:L18,B,B,1,stop,81,3.7
+Spelling and Grammar:L19,A,A,1,stop,140,4.7
+Spelling and Grammar:L20,D,D,1,stop,95,3.8
+Spelling and Grammar:L21,B,B,1,stop,196,6.7
+Spelling and Grammar:L22,A,A,1,stop,460,16.6
+Spelling and Grammar:L23,D,D,1,stop,1296,43.2
+Spelling and Grammar:L24,D,D,1,stop,305,10.9
+Spelling and Grammar:L25,B,D,0,stop,1894,58.8
+Spelling and Grammar:L26,A,A,1,stop,288,9.8
+Spelling and Grammar:L27,D,B,0,stop,2220,75.6
+Spelling and Grammar:L28,D,D,1,stop,144,5.9
+Spelling and Grammar:L29,D,A,0,stop,614,23.3
+Spelling and Grammar:L30,D,D,1,stop,267,10.5
+Spelling and Grammar:L31,B,B,1,stop,205,7.2
+Spelling and Grammar:L32,B,B,1,stop,724,23.6
+Spelling and Grammar:L33,C,C,1,stop,256,9.4
+Spelling and Grammar:L34,A,A,1,stop,2562,85.9
+Spelling and Grammar:L35,A,A,1,stop,229,7.6
+Spelling and Grammar:L36,A,A,1,stop,218,7.0
+Spelling and Grammar:L37,B,B,1,stop,1419,48.5
+Spelling and Grammar:L38,A,A,1,stop,788,25.8
+Spelling and Grammar:L39,C,C,1,stop,1246,43.4
+Spelling and Grammar:L40,D,D,1,stop,168,5.3
+Spelling and Grammar:L41,D,D,1,stop,124,4.3
+Spelling and Grammar:L42,A,A,1,stop,215,7.2
+Spelling and Grammar:L43,B,B,1,stop,207,7.5
+Spelling and Grammar:L44,C,C,1,stop,220,6.6
+Spelling and Grammar:L45,A,A,1,stop,109,3.5
+Spelling and Grammar:L46,C,C,1,stop,195,6.9
+Spelling and Grammar:L47,D,D,1,stop,201,6.5
+Spelling and Grammar:L48,D,D,1,stop,132,4.6
+Spelling and Grammar:L49,B,B,1,stop,717,24.3
+Spelling and Grammar:L50,B,B,1,stop,158,5.2
+Spelling and Grammar:L51,A,A,1,stop,639,18.8
+Spelling and Grammar:L52,C,C,1,stop,177,5.6
+Spelling and Grammar:L53,D,D,1,stop,287,8.6
+Spelling and Grammar:L54,D,A,0,stop,295,9.5
+Spelling and Grammar:L55,C,A,0,stop,216,6.7
+Spelling and Grammar:L56,A,B,0,stop,147,4.8
+Spelling and Grammar:L57,A,A,1,stop,167,5.4
+Spelling and Grammar:L58,D,D,1,stop,156,4.8
+Spelling and Grammar:L59,D,D,1,stop,202,5.7
+Spelling and Grammar:L60,D,D,1,stop,2105,73.6
+Spelling and Grammar:L61,D,D,1,stop,197,5.4
+Spelling and Grammar:L62,A,B,0,stop,3399,106.5
+Spelling and Grammar:L63,C,B,0,stop,427,12.7
+Spelling and Grammar:L64,C,C,1,stop,1738,54.4
+Spelling and Grammar:L65,B,B,1,stop,1690,60.4
+Spelling and Grammar:L66,B,B,1,stop,229,8.5
+Spelling and Grammar:L67,B,B,1,stop,2117,66.7
+Spelling and Grammar:L68,A,B,0,stop,2182,75.4
+Spelling and Grammar:L69,A,A,1,stop,174,6.6
+Spelling and Grammar:L70,C,C,1,stop,2639,84.4
+Spelling and Grammar:L71,D,D,1,stop,152,5.3
+Spelling and Grammar:L72,D,C,0,stop,1768,59.9
+Spelling and Grammar:L73,A,B,0,stop,149,4.8
+Spelling and Grammar:L74,A,C,0,stop,1065,32.3
+Spelling and Grammar:L75,B,A,0,stop,2432,77.8
+Spelling and Grammar:L76,B,C,0,stop,3243,101.5
+Spelling and Grammar:L77,B,B,1,stop,453,18.8
+Spelling and Grammar:L78,C,C,1,stop,113,4.1
+Spelling and Grammar:L79,C,C,1,stop,61,2.7
+Spelling and Grammar:L80,D,C,0,stop,225,7.7
+Spelling and Grammar:L81,A,B,0,stop,233,8.6
+Spelling and Grammar:L82,C,C,1,stop,119,4.7
+Spelling and Grammar:L83,B,B,1,stop,192,7.4
+Spelling and Grammar:L84,B,B,1,stop,150,5.8
+Spelling and Grammar:L85,B,B,1,stop,145,5.3
+Spelling and Grammar:L86,A,A,1,stop,90,3.2
+Spelling and Grammar:L87,A,A,1,stop,78,3.0
+Spelling and Grammar:L88,C,C,1,stop,411,14.2
+Spelling and Grammar:L89,D,D,1,stop,96,3.4
+Spelling and Grammar:L90,D,D,1,stop,97,3.8
+Spelling and Grammar:L91,A,A,1,stop,116,4.4
+Spelling and Grammar:L92,A,A,1,stop,121,4.0
+Spelling and Grammar:L93,B,B,1,stop,104,3.6
+Spelling and Grammar:L94,B,B,1,stop,99,3.6
+Spelling and Grammar:L95,B,B,1,stop,107,3.8
+Spelling and Grammar:L96,C,C,1,stop,124,4.2
+Spelling and Grammar:L97,C,C,1,stop,204,6.0
+Spelling and Grammar:L98,D,B,0,stop,147,4.5
+Spelling and Grammar:L99,A,A,1,stop,70,2.7
+Spelling and Grammar:L100,C,D,0,stop,58,2.8
+Spelling and Grammar:L101,B,B,1,stop,75,3.3
+Spelling and Grammar:L102,B,B,1,stop,80,3.0
+Spelling and Grammar:L103,B,C,0,stop,85,3.7
+Spelling and Grammar:L104,A,A,1,stop,112,4.0
+Spelling and Grammar:L105,A,D,0,stop,128,5.2
+Spelling and Grammar:L106,C,D,0,stop,96,3.5
+Spelling and Grammar:L107,D,D,1,stop,303,10.3
+Spelling and Grammar:L108,D,B,0,stop,101,3.8
+Spelling and Grammar:L109,A,C,0,stop,67,2.9
+Spelling and Grammar:L110,A,A,1,stop,41,2.3
+Spelling and Grammar:L111,C,A,0,stop,79,3.0
+Spelling and Grammar:L112,B,A,0,stop,141,5.4
+Spelling and Grammar:L113,B,C,0,stop,81,3.5
+Spelling and Grammar:L114,C,C,1,stop,161,6.1
+Spelling and Grammar:L115,C,A,0,stop,107,3.6
+Spelling and Grammar:L116,D,D,1,stop,107,4.9
+Spelling and Grammar:L117,D,C,0,stop,62,2.6
+Spelling and Grammar:L118,D,D,1,stop,88,3.4

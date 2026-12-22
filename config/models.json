@@ -1,0 +1,70 @@
+{
+  "runtime": "llama.cpp 1.1.1 (build 12977, commit 1579b0254)",
+  "quantization": "Q4_K_XL, identical tensor types within each pair",
+  "server": {
+    "slots": 1,
+    "context": 36864,
+    "cache_type": "q8_0",
+    "gpu_layers": 99
+  },
+  "sampling": {
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "max_tokens": 8192,
+    "seed": 20261221
+  },
+  "loop_stop": {
+    "blank_characters": 300,
+    "same_character": 1000
+  },
+  "prompts": {
+    "transcribe": "Препиши целия текст от изображението точно както е написан, без обяснения и без промени. Редовете на таблицата пиши на отделни редове, а клетките разделяй с „|“.",
+    "multiple_choice": "Следва въпрос с четири възможни отговора, от които точно един е верен.\n\n{question}\n\nA) {A}\nB) {B}\nC) {C}\nD) {D}\n\nОбоснови се накратко. На последния ред напиши само „Отговор: X“, където X е буквата на верния отговор."
+  },
+  "models": {
+    "bggpt-q3.8": {
+      "id": "INSAIT-Institute/BgGPT-4-Q3.8-27B",
+      "file": "BgGPT-4-Q3.8-27B-Q4_K_XL.gguf",
+      "mmproj": "mmproj-Qwen3.8-27B-BF16.gguf",
+      "top_k": 20,
+      "draft_n_max": 5
+    },
+    "qwen3.8": {
+      "id": "Qwen/Qwen3.8-27B",
+      "file": "Qwen3.8-27B-Q4_K_XL.gguf",
+      "mmproj": "mmproj-Qwen3.8-27B-BF16.gguf",
+      "top_k": 20,
+      "draft_n_max": 5
+    },
+    "bggpt-g4": {
+      "id": "INSAIT-Institute/BgGPT-4-G4-31B",
+      "file": "BgGPT-4-G4-31B-Q4_K_XL.gguf",
+      "mmproj": "mmproj-gemma-4-31B-it-BF16.gguf",
+      "draft": "BgGPT-4-G4-31B-assistant-Q4_K.gguf",
+      "top_k": 64,
+      "draft_n_max": 6
+    },
+    "gemma-4": {
+      "id": "google/gemma-4-31B-it",
+      "file": "gemma-4-31B-it-Q4_K_XL.gguf",
+      "mmproj": "mmproj-gemma-4-31B-it-BF16.gguf",
+      "draft": "gemma-4-31B-it-assistant-Q4_K.gguf",
+      "top_k": 64,
+      "draft_n_max": 6
+    }
+  },
+  "vision_projectors": [
+    {
+      "repo": "ggml-org/Qwen3.8-27B-GGUF",
+      "revision": "04022f64f79dd60cc01a1916a0021683f6bf5a06",
+      "file": "mmproj-Qwen3.8-27B-BF16.gguf",
+      "sha256": "de2a49866988ea272c43dc2a43ee2662c25725a717ca5b9059ea420a97f53fe8"
+    },
+    {
+      "repo": "ggml-org/gemma-4-31B-it-GGUF",
+      "revision": "f39d380138390ea246513ff0f087352f3cfc3a1b",
+      "file": "mmproj-gemma-4-31B-it-BF16.gguf",
+      "sha256": "0e1e4f24cba407a7b91aab0a4175f923dcb075455edd216577270fdffb24658b"
+    }
+  ]
+}

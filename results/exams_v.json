@@ -1,0 +1,27 @@
+{
+  "dataset": "MBZUAI/EXAMS-V, Bulgarian part",
+  "sample": "the 100 questions answered by all four models: 50 text-only, 50 visual",
+  "note": "aggregates only: the dataset states no licence",
+  "correct": {
+    "bggpt-q3.8": {
+      "text_only": 49,
+      "visual": 46
+    },
+    "qwen3.8": {
+      "text_only": 48,
+      "visual": 44
+    },
+    "bggpt-g4": {
+      "text_only": 49,
+      "visual": 45
+    },
+    "gemma-4": {
+      "text_only": 49,
+      "visual": 47
+    }
+  },
+  "questions": {
+    "text_only": 50,
+    "visual": 50
+  }
+}
